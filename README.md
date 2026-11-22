@@ -8,7 +8,7 @@ Live at **https://matif157.github.io** — deployed from the `docs/` folder via 
 
 ## Stack
 
-- React 18 + Vite 5, no runtime UI dependencies
+- React 18 + Vite 8, no runtime UI dependencies
 - Inline `<svg>` network graph (radial hubs, curved routes, interactive route highlighting)
 - Plus Jakarta Sans · JetBrains Mono (Google Fonts)
 - GitHub Pages hosting (source: `main` branch → `/docs`)

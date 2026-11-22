@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-20T21:14:14.890Z",
+  "syncedAt": "2026-11-22T18:39:22.170Z",
   "user": {
     "login": "matif157",
     "name": "Muhammad Atif",
@@ -9,45 +9,78 @@
     "blog": "Muhammad-atif.site.je",
     "followers": 0,
     "following": 1,
-    "publicRepos": 10,
+    "publicRepos": 12,
     "createdAt": "2023-08-26T22:06:10Z"
   },
   "totals": {
-    "publicRepos": 10,
+    "publicRepos": 12,
     "stars": 0,
     "forks": 0,
-    "languages": 4
+    "languages": 5
   },
   "languages": [
     {
       "name": "Python",
       "repos": 4,
-      "share": 50
+      "share": 40
+    },
+    {
+      "name": "TypeScript",
+      "repos": 2,
+      "share": 20
     },
     {
       "name": "PHP",
       "repos": 2,
-      "share": 25
+      "share": 20
     },
     {
       "name": "JavaScript",
       "repos": 1,
-      "share": 12.5
+      "share": 10
     },
     {
       "name": "HTML",
       "repos": 1,
-      "share": 12.5
+      "share": 10
     }
   ],
   "repos": [
+    {
+      "name": "neural-mind-studio-living-atlas",
+      "description": "Neural Mind Studio — Living Mind Atlas: local-first AI-assisted cognitive exploration and editable mind graph",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size": 2556,
+      "url": "https://github.com/matif157/neural-mind-studio-living-atlas",
+      "homepage": null,
+      "topics": [],
+      "pushedAt": "2026-11-22T18:31:08Z",
+      "updatedAt": "2026-11-20T23:25:49Z",
+      "createdAt": "2026-11-20T23:25:37Z"
+    },
+    {
+      "name": "neural-mind-studio",
+      "description": null,
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size": 79,
+      "url": "https://github.com/matif157/neural-mind-studio",
+      "homepage": "https://opencode-matif157.vercel.app",
+      "topics": [],
+      "pushedAt": "2026-11-20T23:41:40Z",
+      "updatedAt": "2026-11-20T23:41:57Z",
+      "createdAt": "2026-11-20T23:21:42Z"
+    },
     {
       "name": "matif157.github.io",
       "description": "Personal portfolio — Muhammad Atif, CRM & Business Software Developer. Lives at matif157.github.io",
       "language": "JavaScript",
       "stars": 0,
       "forks": 0,
-      "size": 2903,
+      "size": 3016,
       "url": "https://github.com/matif157/matif157.github.io",
       "homepage": "https://matif157-github-io.vercel.app",
       "topics": [
@@ -58,7 +91,7 @@
         "react",
         "vite"
       ],
-      "pushedAt": "2026-11-20T20:10:25Z",
+      "pushedAt": "2026-11-20T21:17:58Z",
       "updatedAt": "2026-10-13T11:00:54Z",
       "createdAt": "2026-09-21T00:37:16Z"
     },
@@ -216,10 +249,22 @@
   ],
   "activity": [
     {
+      "id": "repo-neural-mind-studio-living-atlas",
+      "repo": "neural-mind-studio-living-atlas",
+      "message": "Neural Mind Studio — Living Mind Atlas: local-first AI-assisted cognitive exploration and editable mind graph",
+      "at": "2026-11-22T18:31:08Z"
+    },
+    {
+      "id": "repo-neural-mind-studio",
+      "repo": "neural-mind-studio",
+      "message": "Repository updated",
+      "at": "2026-11-20T23:41:40Z"
+    },
+    {
       "id": "repo-matif157.github.io",
       "repo": "matif157.github.io",
       "message": "Personal portfolio — Muhammad Atif, CRM & Business Software Developer. Lives at matif157.github.io",
-      "at": "2026-11-20T20:10:25Z"
+      "at": "2026-11-20T21:17:58Z"
     },
     {
       "id": "repo-odoo-gulf-einvoicing",
@@ -250,18 +295,6 @@
       "repo": "matif1577.github.io",
       "message": "Repository updated",
       "at": "2026-10-13T10:03:28Z"
-    },
-    {
-      "id": "repo-matif157",
-      "repo": "matif157",
-      "message": "Profile — Muhammad Atif, CRM & Business Software Developer. Production PHP/MySQL CRM systems.",
-      "at": "2026-10-13T09:09:06Z"
-    },
-    {
-      "id": "repo-portfolio",
-      "repo": "portfolio",
-      "message": "Portfolio — categorized collection of CRM software, websites, and tools",
-      "at": "2026-10-13T08:51:33Z"
     }
   ]
 }
