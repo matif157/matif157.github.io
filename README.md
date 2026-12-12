@@ -1,59 +1,33 @@
-# matif157.github.io
+# Muhammad Atif — Software & Business Applications Developer
 
-Personal portfolio for **Muhammad Atif — CRM & Business Software Developer**.
+Professional portfolio for **Muhammad Atif**, based in Faisalabad, Pakistan.
 
-The v2 rebuild presents skills and work the way a model router presents models. The hero is an OpenRouter-style network graph: an MA link mark at the centre, AI models and disciplines around it, and every project, tool, language and live data point branching out. Hover or tap a node to trace its route back to MA. Content is real: GitHub data is fetched from the public API, LinkedIn activity is curated and dated.
+- **Main portfolio:** https://matif157.github.io/
+- **Printable CV:** https://matif157.github.io/resume.html
+- **Interactive developer showcase:** https://matif157.github.io/lab.html
+- **GitHub:** https://github.com/matif157
+- **LinkedIn:** https://www.linkedin.com/in/muhammad-atif-932824287
 
-Live at **https://matif157.github.io** — deployed from the `docs/` folder via GitHub Pages.
+## Positioning
 
-Recruiter profile: **https://matif157.github.io/recruiter.html** · Printable ATS resume: **https://matif157.github.io/resume.html**.
+The portfolio is designed for international recruiters and employers considering:
+- Junior / Associate Software Developer
+- PHP Backend Developer
+- CRM / Business Applications Developer
+- ERP / Odoo Application Developer
+- Software Implementation / Application Support
+- Junior Functional QA as an adjacent pathway
 
-## Stack
+PHP and MySQL are the strongest production experience. Python, JavaScript and Odoo are shown as project experience. The portfolio avoids claiming senior-level proficiency in every listed technology.
 
-- React 18 + Vite 8, no runtime UI dependencies
-- Inline `<svg>` network graph (radial hubs, curved routes, interactive route highlighting)
-- Plus Jakarta Sans · JetBrains Mono (Google Fonts)
-- GitHub Pages hosting (source: `main` branch → `/docs`)
+## Featured work
 
-## Run locally
+- SPS CRM, HRM and LiveMachine — employer platform work; source remains private.
+- Asif Snooker Club CRM — public sample demo and project repository.
+- GRAVITY CRM — business application project.
+- Odoo 19 e-invoicing and membership modules.
+- Jarvis local-first Python assistant.
 
-```bash
-npm install
-npm run dev      # http://localhost:5173
-npm run build    # refreshes GitHub data, compiles into docs/
-npm run preview  # preview the production build
-```
+## Hosting
 
-`prebuild` runs `scripts/fetch-github.mjs`, which writes `src/data/github.json` from the public GitHub API. If the API fails or is rate-limited, the previous snapshot is kept and the build continues.
-
-## Structure
-
-```
-src/
-  data/portfolio.js     ← profile, hero copy, skills-as-models, work, contact
-  data/github.json      ← generated build-time GitHub snapshot (user, totals, repos, activity)
-  data/activity.json    ← curated LinkedIn posts, certification, follower count
-  data/graph.js         ← network content: hubs, leaves, links, live numbers
-  lib/github.js         ← shared GitHub shaping, relative time, language colours
-  components/
-    NetworkGraph.jsx    ← MA-centred network with hover/tap route tracing
-    SunMark.jsx         ← sun logo (nav, footer)
-    Hero.jsx            ← headline, network graph, stats strip, marquee
-    Models.jsx          ← skills as filterable model cards
-    Work.jsx            ← project cards with live/repo status
-    GitHubLive.jsx      ← profile panel, recently-pushed feed, repo grid
-    Activity.jsx        ← LinkedIn posts + HubSpot credential
-    Contact.jsx / Footer.jsx / Navbar.jsx / Reveal.jsx
-scripts/fetch-github.mjs ← prebuild GitHub fetcher
-public/                  ← resume PDF/DOCX, sun.svg, icons, og image
-docs/                    ← build output served by GitHub Pages
-```
-
-## Live data notes
-
-- **GitHub** — genuinely live: a build snapshot in `src/data/github.json`, refreshed in the browser from `api.github.com` on every visit. No token used.
-- **LinkedIn** — LinkedIn has no public activity API. `src/data/activity.json` is synced by hand, labelled with a sync date, and every card links back to the real profile/post.
-
-## History
-
-- `v1-axfolio` tag — the previous AxFolio-theme build (dark ink + ember + cream, particle field, preloader, tabbed panels).
+GitHub Pages deploys from the main branch's docs folder. The main site is a responsive recruiter-focused portfolio with a light/dark theme, role-specific positioning tabs, project filters, mobile navigation, scroll progress and a print-ready CV. The original interactive showcase remains available at /lab.html.
