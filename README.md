@@ -6,6 +6,8 @@ The v2 rebuild presents skills and work the way a model router presents models. 
 
 Live at **https://matif157.github.io** — deployed from the `docs/` folder via GitHub Pages.
 
+Recruiter profile: **https://matif157.github.io/recruiter.html** · Printable ATS resume: **https://matif157.github.io/resume.html**.
+
 ## Stack
 
 - React 18 + Vite 8, no runtime UI dependencies
